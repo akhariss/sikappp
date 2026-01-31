@@ -1,0 +1,12 @@
+[21-Oct-2025 20:05:37 Asia/Jakarta] PHP Warning:  mysqli::query(): Couldn't fetch mysqli in /home/sikd1879/public_html/inf/public/admin/index.php on line 85
+[21-Oct-2025 20:11:34 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:11:38 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:11:45 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:11:51 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:12:03 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:12:17 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:12:43 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:12:46 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:13:12 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:14:06 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
+[21-Oct-2025 20:14:10 Asia/Jakarta] PHP Parse error:  syntax error, unexpected 'COUNT' (T_STRING) in /home/sikd1879/public_html/inf/public/admin/dashboard.php on line 10
